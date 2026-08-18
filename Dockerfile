@@ -7,6 +7,10 @@ COPY package*.json ./
 RUN npm install
 
 COPY . .
+
+# Binaries ko Linux executable permission dein
+RUN chmod +x node_modules/.bin/*
+
 RUN npm run build
 
 # Stage 2: Production
