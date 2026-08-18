@@ -1,6 +1,7 @@
 import { config } from 'dotenv';
 import { DataSource } from 'typeorm';
 import { Item } from './items/item.entity';
+import { CreateItem1787040642698 } from './migrations/1787040642698-CreateItem';
 
 config();
 
@@ -12,6 +13,6 @@ export default new DataSource({
   password: process.env.DB_PASSWORD ?? '',
   database: process.env.DB_DATABASE ?? 'simple_app',
   entities: [Item],
-  migrations: ['src/migrations/*.ts'],
+  migrations: [CreateItem1787040642698],
   synchronize: false,
 });

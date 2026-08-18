@@ -27,4 +27,4 @@ ENV PORT=3000
 
 EXPOSE 3000
 
-CMD ["sh", "-c", "if [ \"$RUN_MIGRATIONS\" = \"false\" ]; then node dist/main; else npm run migration:run:prod && node dist/database/seeds/run-seed.js && node dist/main; fi"]
+CMD ["sh", "-c", "if [ \"$RUN_MIGRATIONS\" = \"false\" ]; then node dist/main; else npm run migration:run:prod && node dist/main; fi"]
